@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Colóquio Pablo Rubén Mariconda</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Crimson Text"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            primaryDark: '#0a192f',
+            primaryBlue: '#134074',
+          },
+          keyframes: {
+            fadeIn: {
+              '0%': { opacity: '0', transform: 'translateY(6px)' },
+              '100%': { opacity: '1', transform: 'translateY(0)' },
+            }
+          },
+          animation: {
+            fadeIn: 'fadeIn 0.4s ease-in-out forwards',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans min-h-screen flex flex-col leading-relaxed">
+
+<header class="relative bg-cover bg-[position:center_30%] bg-no-repeat text-white py-14 px-5 border-b-2 border-blue-500" 
+        style="background-image: linear-gradient(rgba(10, 15, 30, 0.75), rgba(10, 15, 30, 0.85)), url('foto_pablo.png');">
+  <div class="max-w-4xl mx-auto">
+    <h1 class="font-serif text-3xl md:text-5xl font-bold text-right text-slate-50 drop-shadow-md mb-1">
+      Colóquio Pablo Rubén Mariconda
+    </h1>
+    <p class="font-serif italic text-base md:text-xl text-right text-slate-200 opacity-90 mb-6">
+      Filosofia, História e Sociologia das Ciências e da Tecnologia
+    </p>
+
+    <nav class="flex flex-col md:flex-row justify-center gap-2.5 max-w-5xl mx-auto mt-4">
+      <button class="nav-btn bg-white text-slate-900 border-white font-semibold shadow-md border px-5 py-2.5 text-sm rounded-md transition-all cursor-pointer" onclick="displayOnOff('home', this)">Início</button>
+      <button class="nav-btn bg-white/10 border-white/20 hover:bg-white/20 hover:border-white text-white border px-5 py-2.5 text-sm font-medium rounded-md transition-all cursor-pointer" onclick="displayOnOff('chamada', this)">Chamada para comunicações</button>
+      <button class="nav-btn bg-white/10 border-white/20 hover:bg-white/20 hover:border-white text-white border px-5 py-2.5 text-sm font-medium rounded-md transition-all cursor-pointer" onclick="displayOnOff('pessoal', this)">Pessoal</button>
+      <button class="nav-btn bg-white/10 border-white/20 hover:bg-white/20 hover:border-white text-white border px-5 py-2.5 text-sm font-medium rounded-md transition-all cursor-pointer" onclick="displayOnOff('programacao', this)">Programação</button>
+    </nav>
+  </div>
+</header>
+
+<main class="flex-1 flex justify-center py-10 px-5">
+  <article class="bg-white w-full max-w-4xl p-6 md:p-11 rounded-xl border border-slate-200 shadow-sm">
+    
+    <!-- ABA INÍCIO -->
+    <div id="home" class="tab-content block animate-fadeIn">
+      <img src="foto_pablo.png" alt="Pablo Rubén Mariconda em palestra" class="w-full h-70 object-cover object-center rounded-lg mb-6 border border-slate-200 shadow-sm">
+      <h1 class="font-serif text-3xl md:text-4xl font-bold text-primaryDark mb-6 pb-3 border-b-2 border-slate-200 text-left">
+        Colóquio em Homenagem a Pablo Rubén Mariconda
+      </h1>
+      <p class="text-slate-800 text-base md:text-lg leading-relaxed text-left md:text-justify mb-5">
+        O Colóquio Pablo Rubén Mariconda reúne pesquisadores em torno da obra e do legado de um dos principais filósofos brasileiros da ciência. O encontro vai discutir sua contribuição à história e à filosofia da ciência, desde seus estudos sobre Galileu e a constituição da ciência moderna até suas reflexões sobre ciência, tecnologia e valores. Serão bem-vindos trabalhos dedicados à obra de Mariconda ou que dialoguem com os problemas e temas que atravessaram sua trajetória intelectual.
+      </p>
+
+        <p class="mb-2.5 text-left"><strong>📍 Local:</strong> Faculdade de Filosofia, Letras e Ciências Humanas (FFLCH) da Universidade de São Paulo (USP) - São Paulo/SP.</p>
+        <p class="mb-2.5 text-left"><strong>📅 Data:</strong> 26 a 30 de abril de 2027.</p>
+        <p class="mb-0 text-left"><strong>📩 Submissões:</strong> Todas as informações sobre o evento, temas e normas para envio encontram-se na aba <a href="#" class="text-blue-600 underline hover:text-blue-800" onclick="displayOnOff('chamada', document.querySelectorAll('.nav-btn')[1])">Chamada para comunicações</a>.</p>
+
+    </div>
+
+    <!-- ABA CHAMADA -->
+    <div id="chamada" class="tab-content hidden animate-fadeIn">
+      <h1 class="font-serif text-3xl md:text-4xl font-bold text-primaryDark mb-6 pb-3 border-b-2 border-slate-200 text-left">
+        Chamada para comunicações
+      </h1>
+      <p class="text-slate-800 text-base md:text-lg leading-relaxed text-left md:text-justify mb-5">
+        Pablo Rubén Mariconda (1949-2025) foi um dos principais filósofos brasileiros no campo da filosofia das ciências, deixando uma obra que se distingue pela amplitude de interesses e pela permanente articulação entre filosofia e história das ciências, bem como pela reflexão crítica sobre a ciência contemporânea. Sua trajetória intelectual percorreu diferentes momentos da tradição científica e filosófica, sem jamais perder de vista a unidade dos problemas que orientaram sua investigação: a constituição histórico-filosófica da racionalidade científica, seus fundamentos epistemológicos, sua relação com as técnicas e os valores, bem como seu papel na sociedade contemporânea.
+      </p>
+
+      <p class="text-slate-800 text-base md:text-lg leading-relaxed text-left md:text-justify mb-5">
+        Seus trabalhos dedicaram-se tanto à filosofia clássica da ciência e às bases epistemológicas do conhecimento científico quanto aos aspectos éticos, políticos e sociais da constituição desse conhecimento, de que resultou o diálogo com autores como Pierre Duhem, Karl Popper, Alexandre Koyré, Eduard Jan Dijksterhuis, Jacques Ellul, Ernan McMullin, Hilary Putnam, Hugh Lacey, Andrew Feenberg, Terry Shinn, Michel Paty, Helen Longino, Hermínio Martins, entre diversos outros. Ao longo de quatro décadas, desenvolveu pesquisas fundamentais sobre a Revolução Científica dos séculos XVI e XVII, com especial atenção às obras de Galileu, Bacon, Descartes e Kepler, à emergência da matematização da natureza e às tradições arquimediana e euclidiana. Essas investigações resultaram não apenas em estudos histórico-conceituais originais, como também em importantes traduções comentadas de obras clássicas (Galileu, Descartes, Newton, Mill, William James, Duhem, Carnap, Russell), contribuindo decisivamente para a consolidação da história e da filosofia da ciência no Brasil.
+      </p>
+
+      <p class="text-slate-800 text-base md:text-lg leading-relaxed text-left md:text-justify mb-5">
+        Em seus trabalhos mais recentes, Mariconda aprofundou a investigação acerca das relações entre conhecimento científico, tecnologia e valores. Em estreita colaboração com Lacey, desenvolveu um modelo filosófico para compreender as interações entre estratégias de pesquisa, valores cognitivos e não cognitivos, oferecendo uma das contribuições mais relevantes da filosofia da ciência contemporânea para a análise crítica da atividade científica.
+      </p>
+
+      <p class="text-slate-800 text-base md:text-lg leading-relaxed text-left md:text-justify mb-5">
+        Sua atuação ultrapassou amplamente a produção acadêmica. Como tradutor, editor, organizador de coleções, fundador da Associação Filosófica Scientiae Studia e da Scientiae Studia — Revista Latino-Americana de Filosofia e História da Ciência — e formador de pesquisadores, desempenhou papel decisivo na constituição da cultura filosófica brasileira, tornando acessíveis ao público de língua portuguesa importantes obras da tradição científica e filosófica.
+      </p>
+
+      <p class="text-slate-800 text-base md:text-lg leading-relaxed text-left md:text-justify mb-5">
+        Este colóquio homenageará seu legado intelectual reunindo pesquisadores cujos trabalhos dialoguem com a obra de Mariconda e/ou que se dediquem aos problemas filosóficos que marcaram sua trajetória. Esse conjunto de problemas pertence a temas como os seguintes:
+      </p>
+
+      <ul class="grid grid-cols-1 md:grid-cols-2 gap-3 my-6 list-none">
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> Revolução Científica dos séculos XVI e XVII</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> Desenvolvimento histórico e conceitual da ciência moderna</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> A racionalidade científica</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> A metodologia das ciências</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> A tradição historiográfica da filosofia das ciências</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> A interação entre a atividade científica e os valores</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> Aplicações do Modelo da Interação entre Valores e a Atividade Científica (M-CV)</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> Ciência, democracia e política científica</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> Filosofia, história e sociologia das técnicas e da tecnologia</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> Epistemologias situadas</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> Filosofia da ciência engajada</li>
+        <li class="bg-slate-100 p-3 rounded-md text-sm border-l-4 border-primaryBlue flex items-center"><span class="text-primaryBlue mr-2">★</span> Tradução, edição e circulação de textos clássicos de ciência e filosofia das ciências</li>
+      </ul>
+
+      <h2 class="font-serif text-2xl font-semibold text-primaryBlue mt-8 mb-4">Instruções para Submissão</h2>
+      <div class="bg-sky-50 border border-sky-200 border-l-4 border-l-blue-600 p-5 rounded-lg my-6">
+        <p class="mb-2.5 text-left"><strong>Formato:</strong> Resumos de até 500 palavras, acompanhados de título, até 5 palavras-chave, nome do(a) autor(a), instituição de vínculo, endereço eletrônico e bibliografia provisória (a bibliografia não conta no limite de palavras).</p>
+        <p class="mb-2.5 text-left"><strong>Prazo de envio:</strong> Até 15 de janeiro de 2027.</p>
+        <p class="mb-2.5 text-left"><strong>E-mail de envio:</strong> <a href="mailto:coloquiomariconda@gmail.com" class="text-blue-600 underline hover:text-blue-800">coloquiomariconda@gmail.com</a></p>
+        <p class="mb-0 text-left"><strong>Critérios de avaliação:</strong> Avaliação por pares considerando adequação aos temas, clareza, conhecimento do domínio, originalidade/interesse, pertinência bibliográfica e aspectos formais.</p>
+      </div>
+
+      <p class="text-slate-800 text-base md:text-lg leading-relaxed text-left md:text-justify mb-2"><strong>Datas importantes:</strong></p>
+      <p class="text-slate-800 text-base md:text-lg leading-relaxed text-left md:text-justify mb-5">
+        • <strong>Resultado da avaliação:</strong> Até 28 de fevereiro de 2027 (via e-mail).<br>
+        • <strong>Programação completa:</strong> Disponível até 25 de março de 2027.
+      </p>
+
+      <p class="italic text-slate-600">Destacamos que um dentre os cinco dias de evento será dedicado a apresentações em modalidade virtual. Aqueles que desejarem apresentar nessa modalidade devem indicá-la na proposta submetida.</p>
+    </div>
+
+    <!-- ABA PESSOAL -->
+    <div id="pessoal" class="tab-content hidden animate-fadeIn">
+      <h1 class="font-serif text-3xl md:text-4xl font-bold text-primaryDark mb-6 pb-3 border-b-2 border-slate-200 text-left">
+        Corpo Docente e Comissões
+      </h1>
+      
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mt-5">
+        <div class="bg-slate-50 p-5 rounded-lg border border-slate-200">
+          <h2 class="font-serif text-xl font-semibold text-primaryDark pb-1.5 mb-3 border-b border-slate-200">Coordenador</h2>
+          <ul class="list-none space-y-1 text-sm text-slate-800">
+            <li>Prof. Dr. Edélcio Gonçalves de Souza (USP)</li>
+          </ul>
+
+          <h2 class="font-serif text-xl font-semibold text-primaryDark pb-1.5 mb-3 border-b border-slate-200 mt-6">Comissão Organizadora</h2>
+          <ul class="list-none space-y-1 text-sm text-slate-800">
+            <li>Eliakim Ferreira Oliveira (USP)</li>
+            <li>Gisele Zanola (USP)</li>
+            <li>Joon Moon (USP)</li>
+            <li>Mariana de Andrade Coelho (USP)</li>
+            <li>Otto Sanchez-Crespo da Rosa (USP)</li>
+            <li>Ricardo Garcez (USP)</li>
+            <li>Thiago Astun Cirino (USP)</li>
+            <li>Willi Roger da Silva (USP)</li>
+          </ul>
+        </div>
+
+        <div class="bg-slate-50 p-5 rounded-lg border border-slate-200">
+          <h2 class="font-serif text-xl font-semibold text-primaryDark pb-1.5 mb-3 border-b border-slate-200">Comissão Científica</h2>
+          <ul class="list-none space-y-1 text-sm text-slate-800">
+            <li>Antonio Augusto Passos Videira (UERJ/UFRJ)</li>
+            <li>Caetano Ernesto Plastino (USP)</li>
+            <li>Eduardo Salles O. Barra (UFPR)</li>
+            <li>Fábio Rodrigo Leite (UFSJ)</li>
+            <li>Gustavo Andrés Caponi (UFSC)</li>
+            <li>Hugh Lacey (Swarthmore College)</li>
+            <li>Ivã Gurgel (USP)</li>
+            <li>João Cortese (USP)</li>
+            <li>Julio Celso Ribeiro de Vasconcelos (UEFS)</li>
+            <li>Kelly Ichitani Koide (UFPE)</li>
+            <li>Luciana Zaterka (UFABC/UFPR)</li>
+            <li>Luís César Guimarães Oliva (USP)</li>
+            <li>Marcus Sacrini (USP)</li>
+            <li>Maria Caramez Carlotto (UFABC)</li>
+            <li>Maria Cecília Leonel Gomes dos Reis (UFABC)</li>
+            <li>Maurício de Carvalho Ramos (USP)</li>
+            <li>Max Rogério Vicentini (UEM)</li>
+            <li>Michel Paty (Paris VII/Université Paris Cité)</li>
+            <li>Miguel Said Vieira (UFABC)</li>
+            <li>Olival Freire Jr. (UFBA)</li>
+            <li>Osvaldo Frota Pessoa (USP)</li>
+            <li>Otávio Bueno (University of Miami)</li>
+            <li>Pablo Lorenzano (UNQ)</li>
+            <li>Paulo Pirozelli Almeida Silva (USP)</li>
+            <li>Paulo Tadeu da Silva (UFABC)</li>
+            <li>Pedro Bravo de Souza (UFABC)</li>
+            <li>Plínio Junqueira Smith (Unifesp)</li>
+            <li>Roberto Bolzani Filho (USP)</li>
+            <li>Renato Rodrigues Kinouchi (UFABC)</li>
+            <li>Samuel José Simon Rodrigues (UnB)</li>
+            <li>Sandra Caponi (UFSC)</li>
+            <li>Sylvia Gemignani Garcia (USP)</li>
+            <li>Valter Alnis Bezerra (USP)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- ABA PROGRAMAÇÃO -->
+    <div id="programacao" class="tab-content hidden animate-fadeIn">
+      <h1 class="font-serif text-3xl md:text-4xl font-bold text-primaryDark mb-6 pb-3 border-b-2 border-slate-200 text-left">
+        Programação
+      </h1>
+      <div class="bg-slate-50 p-5 rounded-lg border border-slate-200">
+        <h2 class="font-serif text-xl font-semibold text-primaryDark pb-1.5 mb-3 border-b border-slate-200">Conferencistas Confirmados</h2>
+        <ul class="list-none space-y-2 text-slate-800">
+          <li>★ <strong>Ana Tereza Reis da Silva</strong> (UnB)</li>
+          <li>★ <strong>Hugh Lacey</strong> (Swarthmore College)</li>
+          <li>★ <strong>Marcos Barbosa de Oliveira</strong> (USP)</li>
+          <li>★ <strong>Otávio Bueno</strong> (University of Miami)</li>
+          <li>★ <strong>Sylvia Gemignani Garcia</strong> (USP)</li>
+          <li>★ <strong>Valter Alnis Bezerra</strong> (USP)</li>
+        </ul>
+      </div>
+      <p class="mt-5 italic text-slate-500 text-sm">* A programação detalhada das mesas e apresentações será divulgada até o dia 25 de março de 2027.</p>
+    </div>
+  </article>
+</main>
+
+<footer class="bg-primaryDark text-slate-400 py-6 px-5 text-center text-sm mt-auto border-t border-white/10">
+  <p><a href="https://scientiaestudia.org.br/associac/pablo-ruben-mariconda.html" target="_blank" class="text-blue-400 hover:text-blue-300 hover:underline transition-colors">✶ Clique aqui para saber mais sobre Pablo Rubén Mariconda</a></p>
+</footer>
+
+<script>
+  function displayOnOff(tabId, btnElement) {
+    // Oculta todas as abas
+    const tabs = document.querySelectorAll('.tab-content');
+    tabs.forEach(tab => {
+      tab.classList.add('hidden');
+      tab.classList.remove('block');
+    });
+
+    // Desativa a estilização ativa dos botões
+    const buttons = document.querySelectorAll('.nav-btn');
+    buttons.forEach(btn => {
+      btn.className = "nav-btn bg-white/10 border-white/20 hover:bg-white/20 hover:border-white text-white border px-5 py-2.5 text-sm font-medium rounded-md transition-all cursor-pointer";
+    });
+
+    // Ativa a aba selecionada
+    const selectedTab = document.getElementById(tabId);
+    selectedTab.classList.remove('hidden');
+    selectedTab.classList.add('block');
+
+    // Aplica o estilo ativo no botão clicado
+    if (btnElement) {
+      btnElement.className = "nav-btn bg-white text-slate-900 border-white font-semibold shadow-md border px-5 py-2.5 text-sm rounded-md transition-all cursor-pointer";
+    }
+  }
+</script>
+
+</body>
+</html>
